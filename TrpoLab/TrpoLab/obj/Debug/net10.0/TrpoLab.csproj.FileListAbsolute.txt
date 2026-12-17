@@ -1,0 +1,14 @@
+D:\VRPO2\TrpoLab\TrpoLab\bin\Debug\net10.0\TrpoLab.exe
+D:\VRPO2\TrpoLab\TrpoLab\bin\Debug\net10.0\TrpoLab.deps.json
+D:\VRPO2\TrpoLab\TrpoLab\bin\Debug\net10.0\TrpoLab.runtimeconfig.json
+D:\VRPO2\TrpoLab\TrpoLab\bin\Debug\net10.0\TrpoLab.dll
+D:\VRPO2\TrpoLab\TrpoLab\bin\Debug\net10.0\TrpoLab.pdb
+D:\VRPO2\TrpoLab\TrpoLab\obj\Debug\net10.0\TrpoLab.GeneratedMSBuildEditorConfig.editorconfig
+D:\VRPO2\TrpoLab\TrpoLab\obj\Debug\net10.0\TrpoLab.AssemblyInfoInputs.cache
+D:\VRPO2\TrpoLab\TrpoLab\obj\Debug\net10.0\TrpoLab.AssemblyInfo.cs
+D:\VRPO2\TrpoLab\TrpoLab\obj\Debug\net10.0\TrpoLab.csproj.CoreCompileInputs.cache
+D:\VRPO2\TrpoLab\TrpoLab\obj\Debug\net10.0\TrpoLab.dll
+D:\VRPO2\TrpoLab\TrpoLab\obj\Debug\net10.0\refint\TrpoLab.dll
+D:\VRPO2\TrpoLab\TrpoLab\obj\Debug\net10.0\TrpoLab.pdb
+D:\VRPO2\TrpoLab\TrpoLab\obj\Debug\net10.0\TrpoLab.genruntimeconfig.cache
+D:\VRPO2\TrpoLab\TrpoLab\obj\Debug\net10.0\ref\TrpoLab.dll
